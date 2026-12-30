@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+artifacts/*
+!artifacts/.gitkeep
+data/raw/*
+data/processed/*
+data/targets/*
+data/ligands_pdbqt/*
+checkpoints/*

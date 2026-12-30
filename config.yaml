@@ -1,0 +1,24 @@
+project_name: PharmaGraph AI
+seed: 42
+data:
+  smiles_column: smiles
+  target_column: label
+  test_size: 0.15
+  validation_size: 0.15
+model:
+  architecture: gin
+  hidden_channels: 128
+  num_layers: 4
+  dropout: 0.20
+training:
+  epochs: 100
+  batch_size: 64
+  learning_rate: 0.001
+  task: regression
+generation:
+  backend: jtvae
+  checkpoint: checkpoints/jtvae.pt
+screening:
+  vina_executable: vina
+  exhaustiveness: 8
+  energy_range: 3
